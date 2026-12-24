@@ -4,7 +4,7 @@ Aplicación Android de [ookuldev](https://ookul.dev) que se conecta por Bluetoot
 
 Este repositorio contiene solo las descargas (APK firmadas) y sus notas de versión; el código fuente no se publica aquí.
 
-- **Descarga (última versión):** https://github.com/Icaro79/tendencia/releases/latest/download/tendencia.apk
+- **Descarga (última versión):** https://github.com/ookuldev/tendencia/releases/latest/download/tendencia.apk
 - Android 8 o superior y la báscula Etekcity ESF37
 - Permisos Bluetooth para hablar con la báscula; **sin permiso de Internet**: tus datos de salud se quedan en el teléfono.
 - La grasa corporal es una **estimación**, no un dato médico.
